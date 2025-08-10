@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: "Lato";
+}
+
+main {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left-section {
+    width: 40%;
+}
+
+.title-container {
+    margin-top: 120px;
+    width: 500px;
+}
+
+.title-container h1 {
+    color: #252525;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.title-container p {
+    font-size: 1.3rem;
+    width: 500px;
+    margin-bottom: 40px;
+}
+
+.title-container a {
+    text-decoration: none;
+    color: white;
+    background-color: #252525;
+    padding: 15px 40px;
+    border-radius: 25px;
+}
+
+.cards-container {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 50px;
+
+}
+
+
+.top-cards {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-item {
+    background-color: var(--color);
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.card-item h1 {
+    margin: 0;
+}
+
+
+.down-card-item {
+    width: 515px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 25px;
+}
+
+.down-card-item img {
+    width: 200px;
+    height: 120px;
+}
+
+.down-card-item p {
+    width: 300px;
+}
+
+.right-section {
+    height: 736px;
+    align-self: flex-end;
+    width: 40%;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.right-section img {
+    width: 650px;
+    position: absolute;
+    z-index: 0;;
+    bottom: 0;
+}
+
+
+.circle-container {
+    top: -80px;
+    left: 230px;
+    z-index: 1;
+    position: absolute;
+}
+
+.circle {
+    position: relative;
+    background-color: white;
+    border-radius: 100%;
+    top: 0;
+    width: 160px;
+    height: 160px;
+    border: 2px #252525 solid;
+    position: relative;
+    background-image: url(src/Vector.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.circle span {
+    position: absolute;
+   
+    top: 5%;
+    left: 50%;
+    transform-origin: 0px 75px;
+    transform: rotate(calc(var(--i) * 15deg));
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.2rem;
+}
