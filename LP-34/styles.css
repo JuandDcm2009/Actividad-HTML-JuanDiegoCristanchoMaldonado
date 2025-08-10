@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-family: "Poppins";   
+}
+
+main {
+
+    width: 1300px;
+    border: 2px solid #252525;
+    margin: 50px auto;
+}
+
+.content {
+    display: flex;
+}
+
+header {
+    border-bottom: #252525 2px solid;
+    width: 100%;
+    text-align: center;
+    font-size: 1.5rem;
+    color: #252525;
+}
+
+
+.left-container {
+    border-right: 2px #252525 solid;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-container {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 400px;
+}
+
+.title-container h1 {
+    margin: 0;
+    margin-top: 40px;
+    font-size: 2.5rem;
+    font-weight: 500;
+    color: #252525;
+}
+
+.title-container p {
+    font-size: 1.2rem;
+    margin-bottom: 35px;
+}
+
+.title-container a {
+    text-decoration: none;
+    background-color: #252525;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 25px;
+    box-shadow: 7px 7px 0px black;
+}
+
+.list-container {
+    margin-top: 60px;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 400px;
+    border: 2px #252525 solid;
+    border-radius: 25px;
+    gap: 30px;
+    padding: 20px 0px;
+
+}
+
+.top-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.down-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.item {
+    width: 150px;
+    font-size: 0.8rem;
+}
+
+.down-content .item::before {
+    display: block;
+    content: "";
+    width: 40%;
+    height: 4px;
+    border-radius: 20px;
+    background-color: #252525;
+}
+
+.right-container {
+    width: 50%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+
+
+.left-images {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    height: 790px;
+}
+
+.right-images {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-end;
+}
+
+.right-images img {
+    width: 300px;
+    height: 250px;
+}
+
+.monda {
+    width: 332px;
+    height: 519px;
+}
