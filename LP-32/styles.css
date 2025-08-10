@@ -1,0 +1,169 @@
+body {
+    margin: 0;
+    font-family: "Lato";
+    background-color: #FBF4DF;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.up-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-section {
+    width: 38%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-section img {
+    margin-top: 50px;
+    margin-bottom: 20px;
+    align-self: flex-start;
+    margin-left: 100px;
+}
+
+.title-container {
+    
+    position: relative;
+    border: 2px #252525 solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: 150px;
+}
+
+.title-container h1 {
+    font-size: 2.5rem;
+    color: #252525;
+    font-weight: normal;
+}
+
+.title-container .squar {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: #EFC356;
+    border: 2px #252525 solid;
+}
+
+._1 {
+    top: -10px;
+    left: -10px;
+}
+
+._2 {
+    top: -10px;
+    right: -10px;
+}
+
+._3 {
+    bottom: -10px;
+    left: -10px;
+}
+
+._4 {
+    bottom: -10px;
+    right: -10px;
+}
+
+.title-section p {
+    width: 380px;
+    font-size: 1rem;
+    margin-bottom: 40px;
+}
+
+.text-container a {
+    text-decoration: none;
+    color: white;
+    background-color: #252525;
+    padding: 14px 50px;
+    border-radius: 25px;
+}
+
+.down-section {
+    margin: 100px 0px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+}
+
+.item-container {
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 990px;
+    background-color: #F8D046;
+    box-shadow: 15px 15px 0px #cfaf3c;
+    border: 2px #252525 solid;
+}
+
+.item {
+    width: 100px;
+}
+
+.item h1 {
+    margin: 0;
+    margin-top: 10px;
+}
+
+.hero-section {
+    width: 40%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 600px;
+}
+
+.hero-section img {
+    position: absolute;
+    
+}
+
+.fond-icon {
+    z-index: 3;
+    right: 10px;
+    bottom: 18px;
+    width: 400px;
+}
+
+.rectangle-icon {
+    z-index: 1;
+    width: 450px;
+    bottom: 0;
+    right: 0;
+}
+
+.union-icon {
+    z-index: 2;
+    right: 40px;
+    bottom: 80px;
+    width: 360px;
+}
+
+.star-icon {
+    z-index: 4;
+    width: 100px;
+    left: 5px;
+    top: 50px;
+}
+
+.asterisk-icon {
+    z-index: 4;
+    width: 65px;
+    bottom: -20px;
+    right: -0px;
+}
