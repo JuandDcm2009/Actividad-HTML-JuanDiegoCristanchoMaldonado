@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    font-family: "Space mono";
+}
+
+main {
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.up-section {
+    
+    position: relative;
+    width: 1300px;
+    height: 768px;
+    background-color: black;
+}
+
+.back-section {
+    z-index: 0;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.front-section {
+    z-index: 1;
+    position: absolute;
+}
+
+.img-container {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.fond-img {
+    position: absolute;
+    width: 700px;
+    right: 0px;
+}
+
+.sun-img {
+    position: absolute;
+    left: 0px;
+}
+
+.card1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 100px;
+    right: 5px;
+}
+
+.card1 h1 {
+    margin: 0;
+    font-family: "Bitter";
+    font-size: 2rem;
+}
+
+.card1 p {
+    margin: 0;
+}
+
+
+.card2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 270px;
+    right: 330px;
+}
+
+.card2 h1 {
+    margin: 0;
+    font-family: "Bitter";
+    font-size: 2rem;
+}
+
+.card2 p {
+    margin: 0;
+}
+
+.title-container {
+    margin-top: 230px;
+    margin-left: 80px;
+}
+
+.title-container h1 {
+    font-family: "Bitter";
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.title-container p {
+    margin: 0;
+    font-size: 1.2rem;
+    width: 500px;
+    margin-bottom: 40px;
+}
+
+.title-container a {
+    text-decoration: none;
+    color: #252525;
+    background-color: white;
+    padding: 13px 40px;
+    border-radius: 23px;
+}
+
+.down-section {
+    margin-bottom: 50px;
+    width: 1300px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.item {
+    border: 1px rgb(211, 211, 211) solid;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.205), rgba(255, 255, 255, 0));
+    height: 230px;
+    width: 300px;
+    padding: 20px;
+    border-radius: 20px;
+}
