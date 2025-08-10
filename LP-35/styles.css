@@ -1,0 +1,153 @@
+@font-face {
+    font-family: "Pfont";
+    src: url(../Fonts/Avenir\ Regular.ttf);
+}
+
+body {
+    margin: 0;
+    font-family: "Pfont";
+}
+
+:root {
+    --font: "Zilla slab"
+}
+
+main {
+    gap: 0px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.left-section {
+    width: 30%;
+}
+
+.title-container {
+    width: 400px;
+    margin-top: 80px;
+}
+
+.title-container h1 {
+    font-size: 2.5rem;
+    font-family: var(--font);
+    margin: 10px 0px;
+}
+
+.title-container img {
+    width: 130px;
+}
+
+.title-container p {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #252525;
+    margin-bottom: 30px;
+}
+
+.title-container a {
+    text-decoration: none;
+    color: white;
+    background-color: #252525;
+    padding: 13px 40px;
+    border-radius: 25px;
+}
+
+.card-container {
+    margin-top: 70px;
+    border: 2px #252525 solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 420px;
+    padding: 10px 0px;
+    box-shadow: 8px 8px 0px #252525;
+}
+
+.card-container p {
+    width: 360px;
+    font-size: 0.8rem;
+    font-style: italic;
+    color: rgb(221, 221, 221);
+    background-color: #252525;
+    padding: 10px;
+}
+
+.right-section {
+    margin: 60px;
+}
+
+.social-container {
+    margin-top: 60px;
+    margin-bottom: 50px;
+}
+
+table {
+    
+    border-spacing: 0;
+    border-collapse: collapse;
+    table-layout: auto;
+}
+
+table img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    margin: 0;
+}
+
+table th {
+    width: 200px;
+    height: 200px;
+    margin: 0;
+    border: 0;
+    background-color: rgb(129, 129, 129);
+    padding: 0;
+}
+
+table td {
+    width: 200px;
+    height: 200px;
+    margin: 0;
+    border: 0;
+    background-color: rgb(133, 133, 133);
+    padding: 0;
+}
+
+.right-section {
+    position: relative;
+}
+
+.right-section div {
+    color: #252525;
+    background-color: white;
+    border: 1px #252525 solid;
+    position: absolute;
+    padding: 8px 8px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 0px #252525;
+}
+
+.item-1 {
+    top: 0;
+    right: 160px;
+    
+}
+
+.item-2 {
+    top: 200px;
+    left: 165px;
+}
+
+.item-3 {
+    top: 400px;
+    right: 165px;
+}
+
+.item-4 {
+    top: 600px;
+    left: 165px;
+}
