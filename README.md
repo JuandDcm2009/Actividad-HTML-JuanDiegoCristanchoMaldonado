@@ -2,4 +2,4 @@
 
 ## Desarroladores
 - Juan Diego Cristancho Maldonado
--  
+- Andrés Felipe Perea Carbadillo
