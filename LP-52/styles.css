@@ -1,0 +1,151 @@
+:root {
+    --c1: #FF6B6B;
+    --c2: #FFA94D;
+    --c3: #FFD43B;
+    --c4: #69DB7C;
+    --c5: #38D9A9;
+    --c6: #4DABF7;
+    --c7: #5C7CFA;
+    --c8: #9775FA;
+    --c9: #F783AC;
+    --f: #252525a8;
+} 
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+font-family: lato;
+}
+@font-face {
+    font-family: 'lato';
+    src: url('src/Lato-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+body{
+    background-color: white;  
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+}
+button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+.main{
+    width: 70%;
+    height: 85vh;
+    margin-top: 7.5vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.left{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    gap: 18px;
+    justify-content: space-between;
+}
+.left > :nth-child(1){
+margin-bottom: 15px;
+}
+.left > :nth-child(2){
+font-size: 18px;
+}
+.left > :nth-child(3){
+width: 180px;
+height: 50px;
+border-radius: 25px;
+background-color: #06040A;
+color: white;
+}
+
+.right{
+    width: 45%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+.up_{
+    width: 100%;
+    height: 150px;
+        display: flex;
+    flex-direction: row;
+}
+.middle{
+width: 100%;
+height: 35%;
+
+position: relative;
+}
+.bottom{
+width: 100%;
+height: 38%;
+display: flex;
+flex-direction: row;
+gap: 50px;
+}
+.bottom div{
+    width: 45%;
+    height: 100%;
+}
+.bottom div img{
+    width: 300px;
+}
+.container{
+    width: 100%;
+    height: 75%;
+    border: 1px solid black;
+    border-radius: 25px;
+    display: flex;
+    position: absolute;
+    justify-content: space-evenly;
+    bottom: 20%;
+    padding: 7%;
+    padding-top: 15%;
+    font-size: 21px;
+    flex-direction: row;
+}
+.container > :nth-child(1){
+position: absolute;
+top: -50px;
+left: 40%;
+display: flex;
+align-items: center;
+width: 110px;
+flex-direction: column;
+}
+.up{
+    width: 100%;
+    height: 33%;
+    position: relative;
+}
+
+.up > :nth-child(1){
+
+    font-size: 90px;
+    position: absolute;
+left: -50%;
+bottom: 40%;
+font-family: 'Times New Roman', Times, serif;
+}
+.up_{
+width: 100%;
+height: 80px;
+font-size: 18px;
+}
+.t{
+    font-weight: bold;
+    color: transparent;
+    -webkit-text-stroke: 0.05px black; /* contorno */
+}
